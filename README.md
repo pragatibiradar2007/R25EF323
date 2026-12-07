@@ -11,3 +11,12 @@ Interested in software development, web technologies, problem-solving, and explo
 
 ## Goals
 Goal: Build real-world projects, improve programming skills, and contribute to open-source projects.
+
+
+## Projects
+
+### 1. Automatic Street Light System
+An IoT-based project that automatically switches street lights ON and OFF using sensors to save electricity.
+
+### 2. Personal Portfolio Website
+A personal website showcasing my education, technical skills, projects, and achievements.
